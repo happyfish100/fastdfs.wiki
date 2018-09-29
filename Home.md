@@ -1,12 +1,12 @@
 # 环境准备
-## 系统软件版本
+## 使用的系统软件
 | 名称         | 说明           |
 |:--|-|
-| centos7.x|此说明只适用于centos7.x|
+| centos|7.x|
 |libfatscommon|FastDFS分离出的一些公用函数包|
 |FastDFS|FastDFS本体|
 |fastdfs-nginx-module|FastDFS和nginx的关联模块|
-|nginx|nginx1.15.4 可以使用最新的nginx|
+|nginx|nginx1.15.4|
 ## 编译环境
 ```shell
 yum install git gcc gcc-c++ make automake autoconf libtool pcre pcre-devel zlib zlib-devel openssl-devel wget vim -y
@@ -16,13 +16,14 @@ yum install git gcc gcc-c++ make automake autoconf libtool pcre pcre-devel zlib 
 |-|-|
 |所有安装包|/usr/local/src|
 |数据存储位置|/home/dfs/|
+#这里我为了方便把日志什么的都放到了dfs
 ```shell
-mkdir /home/dfs #创建数据存储目录 目录可以根据你喜好定义
+mkdir /home/dfs #创建数据存储目录
 cd /usr/local/src #切换到安装目录准备下载安装包
 ```
 ## 安装libfatscommon
 ```shell
-git clone https://github.com/happyfish100/libfastcommon.git --depth 1 #git包
+git clone https://github.com/happyfish100/libfastcommon.git --depth 1
 cd libfastcommon/
 ./make.sh && ./make.sh install #编译安装
 ```
@@ -55,7 +56,6 @@ cd nginx-1.15.4/
 make && make install #编译安装
 ```
 # 单机部署
-
 
 ## tracker配置
 
@@ -108,7 +108,7 @@ server {
     }
 }
 #测试下载，用外部浏览器访问刚才已传过的nginx安装包,引用返回的ID
-http://192.168.0.xxx:8888/group1/M00/00/00/wKgAQ1pysxmAaqhAAA76tz-dVgg.tar.gz
+http://192.168.52.1:8888/group1/M00/00/00/wKgAQ1pysxmAaqhAAA76tz-dVgg.tar.gz
 #弹出下载单机部署全部跑通
 ```
 # 分布式部署
@@ -215,10 +215,9 @@ store_path(数字) #设置几个储存地址写几个 从0开始
 ## 可能遇到的问题
 ```shell
 如果不是root 用户 你必须在除了cd的命令之外 全部加sudo
-如果不是root 用户 编译和安装和非常进行 先编译再安装
+如果不是root 用户 编译和安装分开进行 先编译再安装
 如果上传成功 但是nginx报错404 先检查mod_fastdfs.conf文件中的store_path0是否一致
 如果nginx无法访问 先检查防火墙 和 mod_fastdfs.conf文件tracker_server是否一致
 如果不是在/usr/local/src文件夹下安装 可能会编译出错
-先启动tracker 再启动storage
 ```
-## 教程是在上一位huayanYu(小锅盖)的基础上添加了一些东西，本质上还是huayanYu(小锅盖)写的教程
+教程是在上一位huayanYu(小锅盖)的基础上添加了一些东西，本质上还是huayanYu(小锅盖)写的教程
