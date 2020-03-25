@@ -219,5 +219,6 @@ store_path(数字) #设置几个储存地址写几个 从0开始
 如果上传成功 但是nginx报错404 先检查mod_fastdfs.conf文件中的store_path0是否一致
 如果nginx无法访问 先检查防火墙 和 mod_fastdfs.conf文件tracker_server是否一致
 如果不是在/usr/local/src文件夹下安装 可能会编译出错
+如果 unknown directive "ngx_fastdfs_module" in /usr/local/nginx/conf/nginx.conf:151，可能是nginx一直是启动的，必须要重启nginx才可以，`nginx -s reload`无效。
 ```
 教程是在上一位huayanYu(小锅盖)的基础上添加了一些东西，本质上还是huayanYu(小锅盖)写的教程
