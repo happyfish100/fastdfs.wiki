@@ -3,7 +3,7 @@
 | 名称         | 说明           |
 |:--|-|
 | centos|7.x|
-|libfatscommon|FastDFS分离出的一些公用函数包|
+|libfastcommon|FastDFS分离出的一些公用函数包|
 |FastDFS|FastDFS本体|
 |fastdfs-nginx-module|FastDFS和nginx的关联模块|
 |nginx|nginx1.15.4|
@@ -21,7 +21,7 @@ yum install git gcc gcc-c++ make automake autoconf libtool pcre pcre-devel zlib 
 mkdir /home/dfs #创建数据存储目录
 cd /usr/local/src #切换到安装目录准备下载安装包
 ```
-## 安装libfatscommon
+## 安装libfastcommon
 ```shell
 git clone https://github.com/happyfish100/libfastcommon.git --depth 1
 cd libfastcommon/
