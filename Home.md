@@ -8,8 +8,13 @@
 |fastdfs-nginx-module|FastDFS和nginx的关联模块|
 |nginx|nginx1.15.4|
 ## 编译环境
+CentOS
 ```shell
 yum install git gcc gcc-c++ make automake autoconf libtool pcre pcre-devel zlib zlib-devel openssl-devel wget vim -y
+```
+Debian
+```
+apt-get -y install git gcc g++ make automake autoconf libtool pcre2-utils libpcre2-dev zlib1g zlib1g-dev openssl libssh-dev wget vim
 ```
 ## 磁盘目录
 |说明|位置|
