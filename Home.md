@@ -35,7 +35,7 @@ cd libfastcommon/
 
 ## 安装libserverframe
 ```shell
-git clone https://github.com/happyfish100/libserverframe.git
+git clone https://github.com/happyfish100/libserverframe.git --depth 1
 cd libserverframe/
 ./make
 ```
