@@ -37,7 +37,7 @@ cd libfastcommon/
 ```shell
 git clone https://github.com/happyfish100/libserverframe.git --depth 1
 cd libserverframe/
-./make
+./make.sh && ./make.sh install #编译安装
 ```
 
 ## 安装FastDFS
