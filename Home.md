@@ -189,17 +189,17 @@ systemctl restart firewalld.service #重启
 ```
 ## tracker
 ```shell
-/etc/init.d/fdfs_trackerd start #启动tracker服务
-/etc/init.d/fdfs_trackerd restart #重启动tracker服务
-/etc/init.d/fdfs_trackerd stop #停止tracker服务
-chkconfig fdfs_trackerd on #自启动tracker服务
+systemctl start fdfs_trackerd #启动tracker服务
+systemctl restart fdfs_trackerd #重启动tracker服务
+systemctl stop fdfs_trackerd #停止tracker服务
+systemctl enable fdfs_trackerd  #开机自启动
 ```
 ## storage
 ```shell
-/etc/init.d/fdfs_storaged start #启动storage服务
-/etc/init.d/fdfs_storaged restart #重动storage服务
-/etc/init.d/fdfs_storaged stop #停止动storage服务
-chkconfig fdfs_storaged on #自启动storage服务
+systemctl start fdfs_storaged #启动storage服务
+systemctl restart fdfs_storaged  #重动storage服务
+systemctl stop fdfs_storaged  #停止动storage服务
+systemctl enable fdfs_storaged   #开机自启动
 ```
 ## nginx
 ```shell
