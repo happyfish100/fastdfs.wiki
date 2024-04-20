@@ -9,7 +9,7 @@
 |fastdfs-nginx-module|FastDFS和nginx的关联模块|
 |nginx|nginx1.15.4|
 
-可以采用yum安装和源码编译两种方式之一。
+可以采用安装包（yum或apt）和源码编译两种方式之一。
 
 ## yum安装
 针对CentOS 7 和 CentOS 8及同类Linux发行版，支持 x86_64（intel CPU） 和 aarch64（arm CPU）两种架构。
