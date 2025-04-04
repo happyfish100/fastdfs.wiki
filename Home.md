@@ -17,13 +17,13 @@
 
 CentOS 7、RHEL 7、Oracle Linux 7、Alibaba Cloud Linux 2、Anolis 7、AlmaLinux 7、Amazon Linux 2、Fedora 27及以下版本：
 ```shell
-sudo rpm -ivh http://www.fastken.com/yumrepo/el7/noarch/FastOSrepo-1.0.0-1.el7.centos.noarch.rpm
+sudo rpm -ivh http://www.fastken.cn/yumrepo/el7/noarch/FastOSrepo-1.0.0-1.el7.centos.noarch.rpm
 ```
 
 CentOS 8、Rocky 8、RHEL 8、Oracle Linux 8、Alibaba Cloud Linux 3、Anolis 8、AlmaLinux 8、Amazon Linux 3、Fedora 28及以上版本：
 
 ```shell
-sudo rpm -ivh http://www.fastken.com/yumrepo/el8/noarch/FastOSrepo-1.0.0-1.el8.noarch.rpm
+sudo rpm -ivh http://www.fastken.cn/yumrepo/el8/noarch/FastOSrepo-1.0.0-1.el8.noarch.rpm
 ```
 
 安装 FastDFS软件包：
@@ -37,15 +37,15 @@ sudo yum install fastdfs-server fastdfs-tool fastdfs-config -y
 配置 apt 存储库和签名密钥，以使系统的包管理器启用自动更新：
 ```shell
 sudo apt-get install curl gpg
-curl http://www.fastken.com/aptrepo/packages.fastos.pub | gpg --dearmor > fastos-archive-keyring.gpg
+curl http://www.fastken.cn/aptrepo/packages.fastos.pub | gpg --dearmor > fastos-archive-keyring.gpg
 sudo install -D -o root -g root -m 644 fastos-archive-keyring.gpg /usr/share/keyrings/fastos-archive-keyring.gpg
-sudo sh -c 'echo "deb [signed-by=/usr/share/keyrings/fastos-archive-keyring.gpg] http://www.fastken.com/aptrepo/fastos/ fastos main" > /etc/apt/sources.list.d/fastos.list'
+sudo sh -c 'echo "deb [signed-by=/usr/share/keyrings/fastos-archive-keyring.gpg] http://www.fastken.cn/aptrepo/fastos/ fastos main" > /etc/apt/sources.list.d/fastos.list'
 rm -f fastos-archive-keyring.gpg
 ```
 
 如果需要安装调试包，执行：
 ```shell
-sudo sh -c 'echo "deb [signed-by=/usr/share/keyrings/fastos-archive-keyring.gpg] http://www.fastken.com/aptrepo/fastos-debug/ fastos-debug main" > /etc/apt/sources.list.d/fastos-debug.list'
+sudo sh -c 'echo "deb [signed-by=/usr/share/keyrings/fastos-archive-keyring.gpg] http://www.fastken.cn/aptrepo/fastos-debug/ fastos-debug main" > /etc/apt/sources.list.d/fastos-debug.list'
 ```
 
 安装 FastDFS软件包：
