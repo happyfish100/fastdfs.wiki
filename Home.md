@@ -17,13 +17,13 @@
 
 CentOS 7、RHEL 7、Oracle Linux 7、Alibaba Cloud Linux 2、Anolis 7、AlmaLinux 7、Amazon Linux 2、Fedora 27及以下版本：
 ```shell
-sudo rpm -ivh http://www.fastken.cn/yumrepo/el7/noarch/FastOSrepo-1.0.0-1.el7.centos.noarch.rpm
+sudo rpm -ivh http://www.fastken.cn/yumrepo/el7/noarch/FastOSrepo-1.0.1-1.el7.noarch.rpm
 ```
 
 CentOS 8、Rocky 8、RHEL 8、Oracle Linux 8、Alibaba Cloud Linux 3、Anolis 8、AlmaLinux 8、Amazon Linux 3、Fedora 28及以上版本：
 
 ```shell
-sudo rpm -ivh http://www.fastken.cn/yumrepo/el8/noarch/FastOSrepo-1.0.0-1.el8.noarch.rpm
+sudo rpm -ivh http://www.fastken.cn/yumrepo/el8/noarch/FastOSrepo-1.0.1-1.el8.noarch.rpm
 ```
 
 安装 FastDFS软件包：
