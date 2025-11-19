@@ -1,18 +1,18 @@
 # 环境准备
 ## 使用的系统软件
-| 名称         | 说明           |
-|:--|-|
-|Linux发行版|CentOS和Ubuntu之类的Linux可使用安装包|
-|libfastcommon|FastDFS分离出的公用函数库|
-|libserverframe|FastDFS分离出的网络框架|
-|FastDFS|FastDFS本体|
-|fastdfs-nginx-module|FastDFS和nginx的关联模块|
-|nginx|nginx1.15.4|
+| 名称         | 说明           | 版本 ｜
+|:--|-|-｜
+|Linux发行版|CentOS和Ubuntu之类的Linux可使用安装包| 内核版本 >= 3.10 |
+|libfastcommon|FastDFS分离出的公用函数库| 1.0.83 |
+|libserverframe|FastDFS分离出的网络框架| 1.2.11 |
+|FastDFS|FastDFS本体| 6.15.2 |
+|fastdfs-nginx-module|FastDFS和nginx的关联模块| 1.26 |
+|nginx|nginx| >= 1.15.4 |
 
 可以采用安装包（yum或apt）和源码编译两种方式之一。
 
 ## yum安装
-针对CentOS 7 和 CentOS 8及同类Linux发行版，支持 x86_64（intel CPU） 和 aarch64（arm CPU）两种架构。
+针对CentOS 7、8 和 9 以及同类Linux发行版，支持 x86_64（intel CPU） 和 aarch64（arm CPU）两种架构。
 先安装FastOS.repo yum源，然后就可以安装FastDFS相关软件包了。
 
 CentOS 7、RHEL 7、Oracle Linux 7、Alibaba Cloud Linux 2、Anolis 7、AlmaLinux 7、Amazon Linux 2、Fedora 27及以下版本：
