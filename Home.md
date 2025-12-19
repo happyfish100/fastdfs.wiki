@@ -286,22 +286,22 @@ systemctl enable fdfs_storaged   #开机自启动
 
 ## 配置文件
 ```shell
-tracker_server #有几台服务器写几个
+tracker_server #有几台服务器就配置几个，每个配置一行
 group_name #地址的名称的命名
-bind_addr #服务器ip绑定
+bind_addr #服务器ip绑定，通常不需要绑定本地IP地址
 store_path_count #store_path(数字)有几个写几个
 store_path(数字) #设置几个储存地址写几个 从0开始
 ```
 ## 可能遇到的问题
-```shell
-如果不是root 用户 你必须在除了cd的命令之外 全部加sudo
-如果不是root 用户 编译和安装分开进行 先编译再安装
-如果上传成功 但是nginx报错404 先检查mod_fastdfs.conf文件中的store_path0是否一致
-如果nginx无法访问 先检查防火墙 和 mod_fastdfs.conf文件tracker_server是否一致
-如果不是在/usr/local/src文件夹下安装 可能会编译出错
-如果 unknown directive "ngx_fastdfs_module" in /usr/local/nginx/conf/nginx.conf:151，可能是nginx一直是启动的，必须要重启nginx才可以，`nginx -s reload`无效。
-如果nginx的error.log中提示：ERROR - file: ini_file_reader.c, line: 1051, include file "http.conf" not exists, line: "#include http.conf"
+
+* 如果不是root 用户，你必须在除了cd的命令之外 全部加sudo
+* 如果不是root 用户，编译和安装分开进行 先编译再安装
+* 如果上传成功，但是nginx报错404，先检查mod_fastdfs.conf文件中的store_path0，store_path1等是否一致
+* 如果nginx无法访问，先检查防火墙 和 mod_fastdfs.conf文件tracker_server是否一致
+* 如果不是在/usr/local/src文件夹下安装，可能会编译出错
+* 如果 unknown directive "ngx_fastdfs_module" in /usr/local/nginx/conf/nginx.conf:151，可能是nginx一直是启动的，必须要重启nginx才可以，`nginx -s reload`无效。
+* 如果nginx的error.log中提示：ERROR - file: ini_file_reader.c, line: 1051, include file "http.conf" not exists, line: "#include http.conf"
 ERROR - file: /root/fastdfs-nginx-module/src/common.c, line: 163, load conf file "/etc/fdfs/mod_fastdfs.conf" fail, ret code: 2
-则 需要将fastdfs的源码中的conf文件夹中的http.conf和mime.types cp到 etc/fdf文件夹中。
-```
+则 需要将fastdfs的源码中的conf文件夹中的http.conf和mime.types 拷贝到 /etc/fdfs/ 文件夹中。
+
 教程是在上一位huayanYu(小锅盖)的基础上添加了一些东西，本质上还是huayanYu(小锅盖)写的教程
