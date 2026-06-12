@@ -3,9 +3,9 @@
 | 名称         | 说明           |版本|
 |:--|-|-|
 |Linux发行版|CentOS和Ubuntu之类的Linux可使用安装包|内核版本 >= 3.10|
-|libfastcommon|FastDFS分离出的公用函数库|1.0.83|
-|libserverframe|FastDFS分离出的网络框架|1.2.11|
-|FastDFS|FastDFS本体|6.15.2|
+|libfastcommon|FastDFS分离出的公用函数库|1.0.84|
+|libserverframe|FastDFS分离出的网络框架|1.2.12|
+|FastDFS|FastDFS本体|6.15.4|
 |fastdfs-nginx-module|FastDFS和nginx的关联模块|1.26|
 |nginx|nginx|>= 1.15.4|
 
