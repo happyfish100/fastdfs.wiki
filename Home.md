@@ -6,7 +6,7 @@
 |libfastcommon|FastDFS分离出的公用函数库|1.0.84|
 |libserverframe|FastDFS分离出的网络框架|1.2.12|
 |FastDFS|FastDFS本体|6.15.4|
-|fastdfs-nginx-module|FastDFS和nginx的关联模块|1.26|
+|fastdfs-nginx-module|FastDFS和nginx的关联模块|1.27|
 |nginx|nginx|>= 1.15.4|
 
 可以采用安装包（yum或apt）和源码编译两种方式之一。
