@@ -3,9 +3,9 @@
 | 名称         | 说明           |版本|
 |:--|-|-|
 |Linux发行版|CentOS和Ubuntu之类的Linux可使用安装包|内核版本 >= 3.10|
-|libfastcommon|FastDFS分离出的公用函数库|1.0.85|
-|libserverframe|FastDFS分离出的网络框架|1.2.13|
-|FastDFS|FastDFS本体|6.15.5|
+|libfastcommon|FastDFS分离出的公用函数库|1.0.86|
+|libserverframe|FastDFS分离出的网络框架|1.2.14|
+|FastDFS|FastDFS本体|6.16.0|
 |fastdfs-nginx-module|FastDFS和nginx的关联模块|1.27|
 |nginx|nginx|>= 1.15.4|
 
@@ -279,8 +279,26 @@ systemctl enable fdfs_storaged   #开机自启动
 ```
 ## 检测集群
 ```shell
-/usr/bin/fdfs_monitor /etc/fdfs/storage.conf
+/usr/bin/fdfs_monitor
 # 会显示会有几台服务器 有3台就会 显示 Storage 1-Storage 3的详细信息
+
+# 显示tracker集群状态
+/usr/bin/fdfs_tracker_stat
+
+# 以下命令输出为空，表示tracker全部在线（ACTIVE）
+/usr/bin/fdfs_tracker_stat -N
+
+# 显示storage集群状态
+/usr/bin/fdfs_storage_stat
+
+# 以下命令输出为空，表示storage全部在线（ACTIVE）
+/usr/bin/fdfs_storage_stat -N
+
+# 显示各个 volumn / group的存储容量，包括整个集群的容量
+/usr/bin/fdfs_volumn_stat
+
+# 以上命令均支持 -h 选项查看帮助信息，例如：
+/usr/bin/fdfs_monitor -h
 ```
 # 说明
 
